@@ -37,3 +37,7 @@ Positions are the bodies' centers in points, with y down.
 `Sources/CBox2Dv2/Box2D` is Erin Catto's Box2D 2.0 (2007), unchanged, under its zlib license
 (`Box2D/License.txt`). `TumblerWorld` is a small C++ class over it with a plain interface that
 Swift imports directly.
+
+## License
+
+SwiftTumbler is available under the MIT license (`LICENSE`). Box2D keeps its own zlib license, above.
